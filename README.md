@@ -4,6 +4,10 @@ Shoppio is a full-stack ecommerce application built to demonstrate production-st
 
 This project is designed to show the kind of work a client, recruiter, or hiring team would expect from a developer who can build across the stack and think beyond the happy path.
 
+UI link: https://shoppio-phi.vercel.app/
+
+API link: https://shoppioapi.onrender.com/
+
 ## Why This Project Stands Out
 
 - End-to-end ecommerce workflow from browsing products to placing orders
